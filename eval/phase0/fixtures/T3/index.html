@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Schedule · Week of Dec 15 · Shiftboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">Shiftboard</a>
+    <nav class="mainnav" aria-label="Main">
+      <a href="#" aria-current="page">Schedule</a>
+      <a href="#">Staff</a>
+      <a href="#">Time off</a>
+      <a href="#">Reports</a>
+    </nav>
+    <div class="location">Harbor St. Kitchen</div>
+  </header>
+
+  <main class="page">
+    <div class="page-head">
+      <div>
+        <h1>Schedule</h1>
+        <p class="sub">Week of Dec 15 to Dec 21 · Draft, last edited 9:12 AM</p>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn" id="copyWeek">Copy last week</button>
+        <button type="button" class="btn btn-primary" id="publishBtn" data-tour-id="publish">Publish schedule</button>
+      </div>
+    </div>
+
+    <section class="summary" aria-label="Week summary">
+      <div class="stat" data-tour-id="open-shifts">
+        <span class="stat-label">Open shifts</span>
+        <span class="stat-value" id="openCount">5</span>
+        <button type="button" class="link" id="filterOpen">Show only open</button>
+      </div>
+      <div class="stat" data-tour-id="coverage">
+        <span class="stat-label">Coverage</span>
+        <span class="stat-value">92%</span>
+        <span class="stat-note">Fri dinner and Sat brunch are short</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Scheduled hours</span>
+        <span class="stat-value">412</span>
+        <span class="stat-note">Budget 430</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Labor estimate</span>
+        <span class="stat-value">26.8%</span>
+        <span class="stat-note">Target 28%</span>
+      </div>
+    </section>
+
+    <div class="table-wrap" data-tour-id="schedule-grid">
+      <table class="schedule">
+        <thead>
+          <tr>
+            <th scope="col">Staff</th>
+            <th scope="col">Mon 15</th><th scope="col">Tue 16</th><th scope="col">Wed 17</th>
+            <th scope="col">Thu 18</th><th scope="col">Fri 19</th><th scope="col">Sat 20</th><th scope="col">Sun 21</th>
+          </tr>
+        </thead>
+        <tbody id="scheduleBody"></tbody>
+      </table>
+    </div>
+
+    <p class="legend"><span class="chip chip-open">Open</span> Unassigned shift. Assign someone or leave it open for staff to pick up.</p>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

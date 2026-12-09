@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="side">
+      <p class="side-title">Settings</p>
+      <a href="#" class="active">Profile</a>
+      <a href="#">Notifications</a>
+      <a href="#">Security</a>
+      <a href="#">Billing</a>
+    </aside>
+    <main class="content">
+      <h1>Profile</h1>
+      <p class="intro">This information appears on schedules and in messages to your team.</p>
+      <form id="profileForm" novalidate>
+        <div class="field">
+          <label for="fullName">Full name</label>
+          <input id="fullName" name="fullName" type="text" autocomplete="name" value="Jordan Ellis" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" value="jordan.ellis@example.com" required>
+          <p class="hint">We send schedule changes here.</p>
+        </div>
+        <div class="field">
+          <label for="phone">Mobile phone <span class="optional">(optional)</span></label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" value="">
+          <p class="hint">For shift reminders by text.</p>
+        </div>
+        <div class="field">
+          <label for="language">Language</label>
+          <select id="language" name="language">
+            <option value="en" selected>English</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+          </select>
+        </div>
+        <div class="form-actions">
+          <button type="submit" class="btn-primary">Save changes</button>
+          <span class="status" id="status" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+      <details class="debug">
+        <summary>Last submitted payload</summary>
+        <pre id="payload">Nothing submitted yet.</pre>
+      </details>
+    </main>
+  </div>
+  <script src="form.js"></script>
+</body>
+</html>

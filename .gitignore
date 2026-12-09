@@ -1,0 +1,7 @@
+eval/node_modules/
+eval/phase0/packets/*
+!eval/phase0/packets/README.md
+eval/phase0/private/
+sealed/
+*.zip
+.DS_Store
