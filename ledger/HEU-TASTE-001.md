@@ -1,0 +1,22 @@
+# HEU-TASTE-001
+
+- **Statement:** Make restraint rules conditional on the brief, so they apply unless the brief asks for an expressive or maximal look.
+- **Kind:** Heuristic candidate (architecture of taste rules); applies to the skill's runtime guidance, not to a specific design.
+- **Applies when:** Creative freedom policy, any surface whose brief calls for a loud, playful or maximal personality (for example a festival, a children's product, a streetwear shop).
+- **Exception:** Strict and Controlled extension, where the system's tokens decide and these rules only govern usage.
+- **Verification:** Stage D diversity check across briefs; add at least one brief that explicitly asks for an expressive look, and compare outputs with and without the conditional wording.
+- **Rationale:** Several rules are sound alone but together push every design toward the same calm, mostly neutral look, which is a house style. The intent in the public repo's CLAUDE.md says the skill must never settle into one.
+- **Rules in question** (public repo, as of commit `53fcb43`):
+  - craft-rules.md: "Neutrals do most of the work. The accent is rare and means something."
+  - craft-rules.md: "Tint neutrals slightly toward the brand hue rather than pure grey."
+  - craft-rules.md: "Prefer space over lines to separate things."
+  - craft-rules.md: "Two or three weights at most."
+  - craft-rules.md: "Unprompted motion: at most one orchestrated moment per page."
+  - SKILL.md: "spend boldness in exactly one place and keep the rest quiet."
+- **Conflicts with:** the Reflex tells against generic looks. Loosening restraint must not reopen the clichés those tells name.
+- **Runtime hypothesis:** with the current wording, outputs for expressive briefs converge on a restrained look; with conditional wording, they follow the brief's personality while still passing the quality gate.
+- **Evidence strength:** practitioner judgment (a reading of the rules), not yet observed in runs.
+- **Source:** Claude review of the public skill, 2026-12-09.
+- **Source credibility review:** inference from rule text only; no Phase 0 output has been checked for this yet.
+- **Runtime effectiveness:** untested.
+- **Status:** candidate.
