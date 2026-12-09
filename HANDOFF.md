@@ -5,6 +5,12 @@ Moved from a Claude cloud session to local development in VS Code with Claude Co
 ## Where things stand
 
 - **v1 skill:** `skill/interface-design/` (tag `v1-baseline`). The public repo `inspired-design-skill` publishes the same instructions under the name `inspired-design`. Its skill folder leaves out README.md, ASSESSMENT.md and CLAUDE-INSTRUCTIONS.md, following ARCH-LOAD-001. So the public package is not byte-identical to the benchmarked one.
+- **The public skill has diverged from v1.** On 2026-12-09 these changes were published to `inspired-design-skill` without lab testing. Phase 0 results describe v1, not the published skill.
+  - `198ff23` Stack-agnostic design system guidance. The Tailwind CSS and shadcn/ui section of system-fidelity.md became "Working with the project's stack". The brief template and paste-in lost all framework names.
+  - `d731711` Storybook mentions replaced with "component documentation".
+  - `39e7bb1` and `a8a7218` The Annomation example brief was deleted, along with every reference to it. SKILL.md now says what a good brief contains, and says never to import a design direction from anywhere except the user's brief and the project. CLAUDE.md there now bans product-specific examples inside `skills/`.
+  - `408f031` The "Embedded and secondary surfaces" section of SKILL.md (sections renumbered, so the quality gate is now step 6) and the "Embedded runtimes" section of system-fidelity.md were removed. "Embedded widget" and "side panel" were dropped from surface lists. Craft rules now allow 14px body text for "dense tools and data-heavy interfaces" instead of "tool panels". The "no clear exit" tell remains. The planned embedded runtime and tool panel lenses should restore this guidance in a general form, informed by T3. ChatGPT should know this before researching those lenses.
+  - The public repo has no GitHub release yet, so its README's "download from the latest release" instruction is broken.
 - **Spec:** `spec/V2-SPEC.md` 1.0, approved by Dywayne and reviewed by ChatGPT.
 - **Phase 0 benchmark:** all 30 runs are complete (5 tasks x 2 conditions x 3 repeats). The tasks are T1 Annomation page, T3 embedded tour, T5 dashboard, T7 form edit and T11 requested gradient look, under no skill vs v1.
   - The pilot validated the harness. Every harness fix was post-processing only, and all are logged in the protocol.
