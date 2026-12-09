@@ -10,6 +10,7 @@ Moved from a Claude cloud session to local development in VS Code with Claude Co
   - `d731711` Storybook mentions replaced with "component documentation".
   - `39e7bb1` and `a8a7218` The Annomation example brief was deleted, along with every reference to it. SKILL.md now says what a good brief contains, and says never to import a design direction from anywhere except the user's brief and the project. CLAUDE.md there now bans product-specific examples inside `skills/`.
   - `408f031` The "Embedded and secondary surfaces" section of SKILL.md (sections renumbered, so the quality gate is now step 6) and the "Embedded runtimes" section of system-fidelity.md were removed. "Embedded widget" and "side panel" were dropped from surface lists. Craft rules now allow 14px body text for "dense tools and data-heavy interfaces" instead of "tool panels". The "no clear exit" tell remains. The planned embedded runtime and tool panel lenses should restore this guidance in a general form, informed by T3. ChatGPT should know this before researching those lenses.
+  - `53fcb43`, `96fed54`, `644a153`, `a158ae6` followed (current public is `a158ae6`). These include the removal of "embedded UI" from the no-exit tell, so that tell no longer stands as listed above. Details in `ledger/VERSIONS.md`.
   - The public repo has no GitHub release yet, so its README's "download from the latest release" instruction is broken.
 - **Spec:** `spec/V2-SPEC.md` 1.0, approved by Dywayne and reviewed by ChatGPT.
 - **Phase 0 benchmark:** all 30 runs are complete (5 tasks x 2 conditions x 3 repeats). The tasks are T1 Annomation page, T3 embedded tour, T5 dashboard, T7 form edit and T11 requested gradient look, under no skill vs v1.
@@ -17,7 +18,7 @@ Moved from a Claude cloud session to local development in VS Code with Claude Co
   - Stage 1 packets have been sent to ChatGPT and Dywayne.
   - Stage C uses a ranking with ties allowed (accepted by ChatGPT).
   - **Waiting on:** the Stage 1 review sheets from both reviewers.
-- **Ledger:** ARCH-LOAD-001 to 003 are candidates covering the separation of non-runtime docs, explicit routing, and selective loading. All are untested.
+- **Ledger:** ARCH-LOAD-001 to 003 are candidates covering the separation of non-runtime docs, explicit routing, and selective loading. AGN-001 to 004 are candidates for an agnostic v2: accurate WCAG scope, scoped and labelled numbers, contextual techniques instead of aesthetic defaults, and platform layering. They compare `v1-baseline`, `public-a158ae6` and `agnostic-v2-candidate` (`ledger/VERSIONS.md`). All are untested.
 
 ## Next steps, in order
 
